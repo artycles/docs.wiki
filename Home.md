@@ -14,4 +14,4 @@ Artycles is based on [open source software](http://github.com/makesites/artycles
 * Complete privacy (no log analysis or data archive)
 * Competitive pricing
 
-Please be patient as we compile the documentation. In the meantime feel free to look through the [open source SDKs](http://github.com/apptrack) we're developing for the service.
+Please be patient as we compile the documentation. In the meantime feel free to look through the [open source SDKs](http://github.com/artycles) we're developing for the service.
